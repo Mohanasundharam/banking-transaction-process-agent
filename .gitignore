@@ -1,0 +1,16 @@
+target/
+
+.idea/
+.vscode/
+
+*.iml
+
+.DS_Store
+
+logs/
+
+*.log
+
+.env
+
+out/
